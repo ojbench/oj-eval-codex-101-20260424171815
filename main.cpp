@@ -104,7 +104,7 @@ int main(){
     long long S=a, M=b, H=c;
 
     long long ans = -1;
-    long long upperX = min(S, M) - 1;
+    long long upperX = min({S, M, H}) - 1; // x must be valid for second, minute, and hour displays
     for(long long x=0; x<=upperX; ++x){
         long long y0 = (x - f) % H;
         if(y0 < 0) y0 += H;
@@ -138,4 +138,3 @@ int main(){
     cout << ans << '\n';
     return 0;
 }
-
